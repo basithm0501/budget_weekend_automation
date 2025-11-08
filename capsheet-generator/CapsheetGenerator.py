@@ -90,6 +90,8 @@ def create_budget_weekend_sheet(wb, header, row, template_path):
         else:
             print(f"⚠️ No fill function mapped for: {budget_type}")
 
+    fill_organizational_maintenance(ws, row, 1)
+
     if budget_item1 and budget_item1 not in ("...", "N/A", 'n/a', 'N/a', 'na', 'NA', 'None', 'none', '', ' ', None):
         handle_budget_event(budget_item1, 1)
     if budget_item2 and budget_item2 not in ("...", "N/A", 'n/a', 'N/a', 'na', 'NA', 'None', 'none', '', ' ', None):
