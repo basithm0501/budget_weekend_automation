@@ -686,15 +686,15 @@ def fill_publication(ws, data, budget_num):
 
         # Total Printing Costs
         try:
-            ws["B44"] = int(data[57].strip().replace(",", ""))
+            ws["B45"] = int(data[57].strip().replace(",", ""))
         except (ValueError, TypeError):
-            ws["B44"] = data[57]
+            ws["B45"] = data[57]
 
         # Total Delivery Costs
         try:
-            ws["B44"] = int(data[58].strip().replace(",", ""))
+            ws["B46"] = int(data[58].strip().replace(",", ""))
         except (ValueError, TypeError):
-            ws["B44"] = data[58]
+            ws["B46"] = data[58]
 
     # JOURNAL or MAGAZINE
     elif data[50].strip().lower() == "journal" or data[50].strip().lower() == "magazine":
@@ -727,15 +727,15 @@ def fill_publication(ws, data, budget_num):
 
         # Total Printing Costs
         try:
-            ws["B44"] = int(data[65].strip().replace(",", ""))
+            ws["B45"] = int(data[65].strip().replace(",", ""))
         except (ValueError, TypeError):
-            ws["B44"] = data[65]
+            ws["B45"] = data[65]
 
         # Total Delivery Costs
         try:
-            ws["B44"] = int(data[66].strip().replace(",", ""))
+            ws["B46"] = int(data[66].strip().replace(",", ""))
         except (ValueError, TypeError):
-            ws["B44"] = data[66]
+            ws["B46"] = data[66]
 
     elif data[50].strip().lower() == "online publication":
         print("----> First Budget Event: Publication: Online Publication")
